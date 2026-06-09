@@ -1,0 +1,43 @@
+.border{
+    border: 2px solid rgb(255, 0, 0);
+    margin: 4px;
+}
+
+.flex{
+    display: flex;
+}
+
+.justify-center{
+    justify-content: center;
+}
+.items-center{
+    align-items: center;
+}
+
+.bg-black{
+    background-color: black;
+}
+
+.invert{
+    filter: invert(1);
+}
+
+.black{
+    color: black;
+}
+.bg-grey{
+    background-color: rgb(12, 12, 12);
+}
+.padding-40{
+    padding: 40px;
+}
+
+
+.margin-20{
+    margin: 10px 20px;
+}
+
+.black-gradient{
+        background: linear-gradient(180deg, #1f1f1f, #121212);
+
+}

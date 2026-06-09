@@ -1,0 +1,133 @@
+@media (max-width: 1155px) {
+  .left {
+    position: absolute;
+    left: -1000px;
+    width: min(96vw, 700px);
+    height: 85vh;
+    z-index: 3;
+  }
+  .right {
+    width: 100vw;
+  }
+  .hamburger_cont  {
+    display: block;
+    filter: invert(1);
+  }
+  .close {
+    display: block;
+  }
+
+  #volume, .range, .volIcon, #VOLUME_ICON {
+    display: none;
+  }
+}
+
+@media (max-width: 1000px) {
+  .songinfo_bottom {
+    max-width: 200px;
+  }
+}
+
+@media (min-width: 1000px) and (max-width: 1100px) {
+  .songinfo_bottom {
+    max-width: 300px;
+  }
+}
+
+@media (max-width:768px){
+  .btn1{
+    display: none;
+  }
+  .btn2{
+    display: none;
+  }
+  .home{
+    display: none;
+  }
+  .library {
+    flex: 1;
+    height: auto;
+  }
+  .hamburger_cont{
+    position: relative;
+    right: 30px;
+  }
+  .nav{
+    justify-content: space-between;
+  }
+  .logo2{
+  display: block;
+}
+
+  
+}
+
+
+@media (max-width: 620px) {
+  .songinfo_bottom {
+    left: 10px;
+  }
+  .songtime {
+    right: 10px;
+  }
+}
+@media (max-width: 560px) {
+  .songinfo_bottom {
+    font-size: 8px;
+  }
+  .songtime {
+     font-size: 8px;
+  }
+  .songinfo_bottom {
+    max-width: 120px;
+  }
+
+}
+@media (max-width: 400px) {
+  .songinfo_bottom {
+    font-size: 6px;
+  }
+  .songtime {
+     font-size: 6px;
+     right:-3px;
+  }
+  .songinfo_bottom {
+    max-width: 80px;
+  }
+  .logo2 img
+ {
+    height: 20px;
+}
+#global-search {
+    max-width: 250px;
+    padding: 10px 15px;
+    font-size: 13px;
+}
+  .margin-20 {
+    margin: 20px 10px;
+}
+
+}
+
+@media (width <= 480px) {
+  /* small phones */
+}
+
+@media (width <= 768px) {
+  /* phones / small tablets */
+}
+
+@media (min-height: 1030px) {
+  .library {
+    flex: 1;
+  }
+}
+
+@media (max-height: 768px) {
+  .legal-links {
+    display: none;
+  }
+  .songlist {
+    max-height: 90%;
+  }
+}
